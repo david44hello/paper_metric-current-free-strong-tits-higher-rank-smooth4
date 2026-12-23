@@ -1,0 +1,145 @@
+{
+  "schema_version": 1,
+  "tool_version": "1.50",
+  "label": "Paper 255-D (v1)",
+  "created_utc": "2026-12-23 05:05:07 UTC",
+  "elapsed_seconds": 6.407,
+  "manifest": {
+    "filename": "SHA256SUMS.txt",
+    "sha256": "47f4323629844a6c551ad4d5873c31f235a33c75155d5d1c6782967fe25e7a64",
+    "size_bytes": 379
+  },
+  "files": [
+    {
+      "display_name": "metric_current_free_strong_tits_higher_rank_smooth4_v1.pdf",
+      "sha256": "c58bfd6b9e673c6fe4ee72181accdfdc1cb32b83e31d16a16f5a27939ea2f436",
+      "size_bytes": 810520,
+      "is_pdf": true
+    },
+    {
+      "display_name": "metric_current_free_strong_tits_higher_rank_smooth4.tex",
+      "sha256": "2ca1262e18eeab8385439eb110d3d14f9248169f11fc4a8147f8198552f483bd",
+      "size_bytes": 243063,
+      "is_pdf": false
+    },
+    {
+      "display_name": "metric_current_free_strong_tits_higher_rank_smooth4_v1_source.zip",
+      "sha256": "abbd820a8b7ae27fc03342305b045afe6abf708f59fc6e31e11a1b6c105ebfad",
+      "size_bytes": 69963,
+      "is_pdf": false
+    }
+  ],
+  "rfc3161": [
+    {
+      "status": "Granted.",
+      "policy_oid": "2.16.840.1.114412.7.1",
+      "hash_algorithm": "sha256",
+      "serial_number": "0x80915AE03C956A7A77E36FFBEA8E967B",
+      "raw_time": "Dec 23 05:05:01 2026 GMT",
+      "utc_time": "2026-12-23 05:05:01 UTC",
+      "utc_unix": 1798002301,
+      "message_digest_hex": "47f4323629844a6c551ad4d5873c31f235a33c75155d5d1c6782967fe25e7a64",
+      "tsa_field": "unspecified",
+      "verified": true,
+      "ca_file": "/etc/ssl/certs/ca-certificates.crt",
+      "tsa_name": "DigiCert",
+      "tsa_url": "http://timestamp.digicert.com",
+      "tsr_file": "SHA256SUMS.txt.tsr",
+      "target_label": "SHA256SUMS.txt",
+      "target_sha256": "47f4323629844a6c551ad4d5873c31f235a33c75155d5d1c6782967fe25e7a64"
+    },
+    {
+      "status": "Granted.",
+      "policy_oid": "2.16.840.1.114412.7.1",
+      "hash_algorithm": "sha256",
+      "serial_number": "0x1FCA7F4692324DD69E98DA289C749906",
+      "raw_time": "Dec 23 05:05:01 2026 GMT",
+      "utc_time": "2026-12-23 05:05:01 UTC",
+      "utc_unix": 1798002301,
+      "message_digest_hex": "c58bfd6b9e673c6fe4ee72181accdfdc1cb32b83e31d16a16f5a27939ea2f436",
+      "tsa_field": "unspecified",
+      "verified": true,
+      "ca_file": "/etc/ssl/certs/ca-certificates.crt",
+      "tsa_name": "DigiCert",
+      "tsa_url": "http://timestamp.digicert.com",
+      "tsr_file": "metric_current_free_strong_tits_higher_rank_smooth4_v1.pdf.tsr",
+      "target_label": "metric_current_free_strong_tits_higher_rank_smooth4_v1.pdf",
+      "target_sha256": "c58bfd6b9e673c6fe4ee72181accdfdc1cb32b83e31d16a16f5a27939ea2f436"
+    }
+  ],
+  "opentimestamps": [
+    {
+      "ots_path": "/home/dave/people/Alice1502/work/post_255-D_v1/timestamps_v1/SHA256SUMS.txt.ots",
+      "file_digest_hex": "47f4323629844a6c551ad4d5873c31f235a33c75155d5d1c6782967fe25e7a64",
+      "digest_matches": true,
+      "pending_calendars": [
+        "https://alice.btc.calendar.opentimestamps.org",
+        "https://bob.btc.calendar.opentimestamps.org",
+        "https://btc.calendar.catallaxy.com",
+        "https://finney.calendar.eternitywall.com"
+      ],
+      "bitcoin_attestations": [],
+      "other_attestations": [],
+      "has_bitcoin_attestation": false,
+      "target_label": "SHA256SUMS.txt",
+      "ots_file": "SHA256SUMS.txt.ots",
+      "submitted_utc": "2026-12-23 05:05:02 UTC",
+      "submitted_utc_minute": "2026-12-23 05:05 UTC",
+      "status": "PENDING",
+      "bitcoin_verified": false,
+      "best_bitcoin": null
+    },
+    {
+      "ots_path": "/home/dave/people/Alice1502/work/post_255-D_v1/timestamps_v1/metric_current_free_strong_tits_higher_rank_smooth4_v1.pdf.ots",
+      "file_digest_hex": "c58bfd6b9e673c6fe4ee72181accdfdc1cb32b83e31d16a16f5a27939ea2f436",
+      "digest_matches": true,
+      "pending_calendars": [
+        "https://alice.btc.calendar.opentimestamps.org",
+        "https://bob.btc.calendar.opentimestamps.org",
+        "https://btc.calendar.catallaxy.com",
+        "https://finney.calendar.eternitywall.com"
+      ],
+      "bitcoin_attestations": [],
+      "other_attestations": [],
+      "has_bitcoin_attestation": false,
+      "target_label": "metric_current_free_strong_tits_higher_rank_smooth4_v1.pdf",
+      "ots_file": "metric_current_free_strong_tits_higher_rank_smooth4_v1.pdf.ots",
+      "submitted_utc": "2026-12-23 05:05:02 UTC",
+      "submitted_utc_minute": "2026-12-23 05:05 UTC",
+      "status": "PENDING",
+      "bitcoin_verified": false,
+      "best_bitcoin": null
+    }
+  ],
+  "public_urls": {
+    "zenodo_url": "https://doi.org/10.5281/zenodo.25552527",
+    "github_url": "https://github.com/david44hello/paper_metric-current-free-strong-tits-higher-rank-smooth4/tree/v1"
+  },
+  "archive_pings": [
+    {
+      "service": "Wayback Machine",
+      "target_url": "https://doi.org/10.5281/zenodo.25552527",
+      "status": "unavailable",
+      "http_code": 0,
+      "archive_url": "",
+      "note": "Best-effort ping did not complete within 6s (TimeoutError: The read operation timed out)"
+    },
+    {
+      "service": "Wayback Machine",
+      "target_url": "https://github.com/david44hello/paper_metric-current-free-strong-tits-higher-rank-smooth4/tree/v1",
+      "status": "unavailable",
+      "http_code": 0,
+      "archive_url": "",
+      "note": "Best-effort ping did not complete within 6s (TimeoutError: The read operation timed out)"
+    },
+    {
+      "service": "Software Heritage",
+      "target_url": "https://github.com/david44hello/paper_metric-current-free-strong-tits-higher-rank-smooth4",
+      "status": "accepted",
+      "http_code": 200,
+      "archive_url": "https://archive.softwareheritage.org/browse/origin/directory/?origin_url=https%3A%2F%2Fgithub.com%2Fdavid44hello%2Fpaper_metric-current-free-strong-tits-higher-rank-smooth4",
+      "note": "Save request status: accepted"
+    }
+  ],
+  "github_publish": null
+}
